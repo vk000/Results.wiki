@@ -1,0 +1,2 @@
+DMRC Maintainer Result 2016 is going to be declared on 21 July, 2016 so all the students who appeared in this exam be ready to check their result on official site. This is official informed that [DMRC Maintainer Result 2016](http://www.futurefunda.com/maintainer-result-2016-dmrc-www-delhimetrorail-com-fitter-electrician-ref-ac/) will be released on 21-7-2016. 
+![DMRC Maintainer Result 2016](http://www.futurefunda.com/wp-content/uploads/2016/07/Maintainer-Result-2016-DMRC-@-www.delhimetrorail.com-Fitter-Electrician-Ref-AC.jpg)
